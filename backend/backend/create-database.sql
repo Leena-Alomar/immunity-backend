@@ -1,0 +1,5 @@
+CREATE DATABASE Immunity;
+
+CREATE USER Immunity_admin WITH PASSWORD 'pass';
+
+GRANT ALL PRIVILEGES ON DATABASE Immunity TO Immunity_admin;
